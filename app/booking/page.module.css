@@ -1,0 +1,47 @@
+.page { padding: var(--space-8) 0; }
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--space-6); }
+.title { font-size: var(--font-2xl); font-weight: 700; margin-bottom: var(--space-8); }
+.layout { display: flex; gap: var(--space-12); }
+.main { flex: 1; }
+.section { margin-bottom: var(--space-6); }
+.section h2 { font-size: var(--font-xl); margin-bottom: var(--space-4); }
+.tripDetail { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3); }
+.tripDetail p { color: var(--text-secondary); font-size: var(--font-sm); margin-top: 4px; }
+.editBtn { background: none; border: none; color: var(--text-primary); font-weight: 600; font-size: var(--font-sm); cursor: pointer; text-decoration: underline; font-family: inherit; }
+.paymentForm { display: flex; flex-direction: column; gap: var(--space-4); }
+.cardIcons { display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-2); }
+.field { display: flex; flex-direction: column; gap: var(--space-2); }
+.field label { font-size: var(--font-sm); font-weight: 600; }
+.input { padding: var(--space-3) var(--space-4); border: 1.5px solid var(--border-primary); border-radius: var(--radius-md); font-size: var(--font-md); background: var(--bg-input); color: var(--text-primary); outline: none; }
+.input:focus { border-color: var(--border-focus); }
+.fieldRow { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.cancellation { padding: var(--space-4); background: var(--bg-secondary); border-radius: var(--radius-md); }
+.cancellation h3 { font-size: var(--font-sm); margin-bottom: var(--space-2); }
+.cancellation p { font-size: var(--font-sm); color: var(--text-secondary); }
+.confirmBtn { padding: var(--space-4); background: linear-gradient(135deg, var(--primary), #E31C5F); color: white; border: none; border-radius: var(--radius-md); font-size: var(--font-md); font-weight: 700; cursor: pointer; font-family: inherit; transition: all var(--transition-base); }
+.confirmBtn:hover { background: linear-gradient(135deg, #E31C5F, #C41849); transform: translateY(-1px); }
+.sidebar { width: 380px; flex-shrink: 0; }
+.propertyCard { display: flex; gap: var(--space-4); padding: var(--space-4); border: 1px solid var(--border-secondary); border-radius: var(--radius-xl); }
+.propertyImg { width: 140px; height: 100px; object-fit: cover; border-radius: var(--radius-md); }
+.propertyInfo { flex: 1; }
+.propertyType { font-size: var(--font-xs); color: var(--text-secondary); margin-bottom: 4px; }
+.propertyInfo h3 { font-size: var(--font-sm); font-weight: 600; margin-bottom: var(--space-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.propertyRating { display: flex; align-items: center; gap: 4px; font-size: var(--font-sm); }
+.priceSummary { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-4); }
+.priceRow { display: flex; justify-content: space-between; font-size: var(--font-sm); color: var(--text-secondary); }
+.priceTotal { padding-top: var(--space-4); border-top: 1px solid var(--border-secondary); font-weight: 700; color: var(--text-primary); font-size: var(--font-md); }
+
+/* Confirmation */
+.confirmation { text-align: center; max-width: 500px; margin: 0 auto; padding: var(--space-16) var(--space-6); animation: fadeInUp 0.5s ease-out; }
+.confirmIcon { font-size: 4rem; margin-bottom: var(--space-4); }
+.confirmation h1 { margin-bottom: var(--space-3); }
+.confirmation > p { color: var(--text-secondary); margin-bottom: var(--space-8); }
+.confirmDetails { background: var(--bg-secondary); border-radius: var(--radius-xl); padding: var(--space-6); margin-bottom: var(--space-8); }
+.confirmRow { display: flex; justify-content: space-between; padding: var(--space-3) 0; border-bottom: 1px solid var(--border-secondary); font-size: var(--font-sm); }
+.confirmRow:last-child { border-bottom: none; font-weight: 700; font-size: var(--font-md); }
+.confirmActions { display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; }
+
+@media (max-width: 768px) {
+  .layout { flex-direction: column-reverse; }
+  .sidebar { width: 100%; }
+}

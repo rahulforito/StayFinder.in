@@ -1,0 +1,38 @@
+.page { padding: var(--space-8) 0; min-height: calc(100vh - var(--navbar-height)); display: flex; align-items: flex-start; }
+.container { max-width: 700px; margin: 0 auto; padding: 0 var(--space-6); width: 100%; }
+.progressBar { display: flex; gap: var(--space-2); margin-bottom: var(--space-8); }
+.progressStep { flex: 1; height: 4px; border-radius: 2px; background: var(--border-secondary); transition: background var(--transition-base); }
+.progressActive { background: var(--primary); }
+.card { background: var(--bg-card); border: 1px solid var(--border-secondary); border-radius: var(--radius-xl); padding: var(--space-10); }
+.stepContent h1 { font-size: var(--font-2xl); font-weight: 700; margin-bottom: var(--space-2); }
+.stepDesc { color: var(--text-secondary); margin-bottom: var(--space-6); }
+.typeGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin-top: var(--space-6); }
+.typeBtn { padding: var(--space-4); border: 1.5px solid var(--border-primary); border-radius: var(--radius-lg); background: var(--bg-primary); color: var(--text-primary); font-size: var(--font-md); font-weight: 600; cursor: pointer; transition: all var(--transition-base); font-family: inherit; }
+.typeBtn:hover { border-color: var(--text-primary); }
+.typeBtnActive { border-color: var(--primary); background: var(--primary-light); color: var(--primary); }
+.formFields { display: flex; flex-direction: column; gap: var(--space-4); margin-top: var(--space-6); }
+.field { display: flex; flex-direction: column; gap: var(--space-2); }
+.field label { font-size: var(--font-sm); font-weight: 600; }
+.input { padding: var(--space-3) var(--space-4); border: 1.5px solid var(--border-primary); border-radius: var(--radius-md); font-size: var(--font-md); background: var(--bg-input); color: var(--text-primary); outline: none; font-family: inherit; }
+.input:focus { border-color: var(--border-focus); }
+.textarea { padding: var(--space-3) var(--space-4); border: 1.5px solid var(--border-primary); border-radius: var(--radius-md); font-size: var(--font-md); background: var(--bg-input); color: var(--text-primary); outline: none; resize: vertical; font-family: inherit; }
+.counterGrid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.counter { display: flex; justify-content: space-between; align-items: center; padding: var(--space-4); border: 1px solid var(--border-secondary); border-radius: var(--radius-md); }
+.counter span { font-weight: 500; }
+.counterControls { display: flex; align-items: center; gap: var(--space-3); }
+.counterControls button { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border-primary); background: var(--bg-primary); color: var(--text-primary); font-size: var(--font-lg); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all var(--transition-base); }
+.counterControls button:hover { border-color: var(--text-primary); }
+.amenityGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin-top: var(--space-6); }
+.amenityBtn { padding: var(--space-3) var(--space-4); border: 1.5px solid var(--border-primary); border-radius: var(--radius-md); background: var(--bg-primary); color: var(--text-primary); font-size: var(--font-sm); cursor: pointer; transition: all var(--transition-base); font-family: inherit; }
+.amenityBtn:hover { border-color: var(--text-primary); }
+.amenityBtnActive { border-color: var(--primary); background: var(--primary-light); color: var(--primary); }
+.priceInput { display: flex; align-items: center; justify-content: center; gap: var(--space-2); margin-top: var(--space-8); }
+.priceCurrency { font-size: 3rem; font-weight: 700; color: var(--text-secondary); }
+.priceField { font-size: 3rem; font-weight: 700; width: 200px; text-align: center; border: none; border-bottom: 3px solid var(--primary); outline: none; background: transparent; color: var(--text-primary); font-family: inherit; }
+.priceNight { font-size: var(--font-lg); color: var(--text-secondary); margin-left: var(--space-2); }
+.navigation { display: flex; gap: var(--space-4); margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--border-secondary); }
+
+@media (max-width: 600px) {
+  .typeGrid, .amenityGrid { grid-template-columns: repeat(2, 1fr); }
+  .counterGrid { grid-template-columns: 1fr; }
+}
